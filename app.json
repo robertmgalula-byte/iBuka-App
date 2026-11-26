@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "iBuka",
+    "slug": "ibuka-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#101820"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "tz.ibuka.app"
+    },
+    "android": {
+      "package": "tz.ibuka.app"
+    }
+  }
+}
